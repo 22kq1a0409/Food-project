@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Place Order</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f9f9f9;
+      margin: 0;
+      padding: 0;
+    }
+
+    .container {
+      width: 400px;
+      margin: 50px auto;
+      padding: 20px;
+      background: white;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+      border-radius: 8px;
+    }
+
+    h2 {
+      text-align: center;
+      color: #333;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+    }
+
+    label {
+      margin: 10px 0 5px;
+      font-weight: bold;
+    }
+
+    input, select, textarea, button {
+      padding: 10px;
+      margin-bottom: 15px;
+      border-radius: 4px;
+      border: 1px solid #ccc;
+      font-size: 16px;
+    }
+
+    button {
+      background-color: #28a745;
+      color: white;
+      border: none;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+
+    button:hover {
+      background-color: #bad8c0;
+    }
+
+    .success-message {
+      text-align: center;
+      color: green;
+      display: none;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h2>Place Your Order</h2>
+    <form id="orderForm">
+      <label for="name"> Name</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="address">Shipping Address</label>
+      <textarea id="address" name="address" rows="3" required></textarea>
+
+      <label for="product">Product</label>
+      <select id="product" name="product" required>
+        <option value="">--Select a product--</option>
+        <option value="">--Drinks--</option>
+        <option value="Product ">thumb ups</option>
+        <option value="Product 2">sprite</option>
+        <option value="Product 3">maaza</option>
+        <option value="Product 4">coca cola</option>
+        <option value="Product 5">limca</option>
+        <option value="">--Select a product--</option>
+         <option value="">--Non-veg--</option>
+        <option value="Product 6">chicken</option>
+        <option value="Product 7">chicken 65</option>
+        <option value="Product 8">mutton</option>
+        <option value="Product 9">chicken tikka</option>
+        <option value="Product 10">chicken rolls</option>
+        <option value="">--Select a product--</option>
+         <option value="">--Cake items--</option>
+        <option value="Product 11">black forest</option>
+        <option value="Product 12">whie forest</option>
+        <option value="Product 13">red velvet</option>
+        <option value="Product 14">cool cake</option>
+        <option value="Product 15">chocolate</option>
+      </select>
+
+      <label for="quantity">Quantity</label>
+      <input type="number" id="quantity" name="quantity" min="1" required>
+
+      <button type="submit">Place Order</button>
+    </form>
+    <p class="success-message" id="successMessage">Order placed successfully!</p>
+  </div>
+
+  <script>
+    const form = document.getElementById('orderForm');
+    const successMessage = document.getElementById('successMessage');
+
+    form.addEventListener('submit', function(e) {
+      e.preventDefault(); // Prevent actual form submission
+      successMessage.style.display = 'block'; // Show success message
+      form.reset(); // Clear the form
+    });
+  </script>
+
+</body>
+</html>

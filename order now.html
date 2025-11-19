@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Order Now</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="order-container">
+    <h1>Order Now</h1>
+    <form action="#" method="post">
+      <label for="name">Full Name:</label>
+      <input type="text" id="name" name="name" required />
+
+      <label for="address">Address:</label>
+      <textarea id="address" name="address" rows="3" required></textarea>
+
+      <label for="product">Select Product:</label>
+      <select id="product" name="product" required>
+        <option value="">--Choose an option--</option>
+        <option value="product1"></option>
+        <option value="product2">Milk shakes</option>
+        <option value="product3">Chocolate shake</option>
+        <option value="product4">Chocolate lava cake</option>
+        <option value="product5">Pan cakr</option>
+        <option value="product6">chocolate cake</option>
+        <option value="product7">pizza</option>
+        <option value="product8">veg pizza</option>
+        <option value="product10">Bread omlet</option>
+        <option value="product11">mushroom pizza</option>
+        <option value="product12">french fries</option>
+        <option value="product13">kfc</option>
+        <option value="product14">apollo fish</option>
+        <option value="product15">fish</option>
+        <option value="product16">chicken pizza</option>
+        <option value="product17">chicken 65</option>
+      </select>
+
+      <label for="quantity">Quantity:</label>
+      <input type="number" id="quantity" name="quantity" min="1" required />
+      <input type="number" id="quantity" name="quantity" max="10" required />
+
+      <button type="submit">Place Order</button>
+    </form>
+  </div>
+</body>
+</html>
+

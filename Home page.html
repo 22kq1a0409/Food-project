@@ -1,0 +1,172 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Fast Food Zone</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    /* CSS here for self-containment */
+    body {
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      background-color: #fff;
+      color: #333;
+    }
+
+    .header {
+      background-color: #ffb300;  /* solid color, no background image */
+      background-image: none !important; /* explicitly no image */
+      padding: 15px;
+      color: #000;
+    }
+
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .home {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      font-weight: 600;
+    }
+
+    .location {
+      font-size: 13px;
+      color: #444;
+      margin: 5px 0 10px 0;
+    }
+
+    .search-bar {
+      display: flex;
+      align-items: center;
+      margin-bottom: 10px;
+    }
+
+    .search-bar input {
+      flex: 1;
+      padding: 10px;
+      border: none;
+      border-radius: 8px 0 0 8px;
+      font-size: 14px;
+    }
+
+    .search-bar button {
+      background-color: #fff;
+      border: none;
+      padding: 10px 12px;
+      border-radius: 0 8px 8px 0;
+      cursor: pointer;
+    }
+
+    .offer-banner {
+      background: #fff6e0;
+      border-radius: 10px;
+      padding: 15px;
+      text-align: center;
+    }
+
+    .offer-banner h3 {
+      color: #ff6f00;
+      margin: 5px 0;
+    }
+
+    .offer-banner button {
+      background: #ff6f00;
+      color: white;
+      border: none;
+      padding: 8px 15px;
+      border-radius: 5px;
+      margin-top: 8px;
+      cursor: pointer;
+      font-weight: 600;
+    }
+
+    /* Rest of your CSS remains unchanged, omitted here for brevity */
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="top-bar">
+      <div class="home">
+        <span class="home-icon">🏠</span>
+        <span class="home-text">Home</span>
+      </div>
+      <div class="profile">👤</div>
+    </div>
+
+    <p class="location">Pace Institute of Technology and Sciences</p>
+
+    <div class="search-bar">
+      <input type="text" placeholder="Search for 'Pizza', 'Biryani'..." />
+      <button>🎤</button>
+    </div>
+
+    <div class="offer-banner">
+      <div class="offer-text">
+        <h3>Get EXTRA ₹50 OFF!</h3>
+        <p>Win today, eat for less tomorrow.</p>
+        <button>ORDER NOW</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Fast Delivery -->
+  <section class="fast-delivery">
+    <h3>Fast delivery</h3>
+    <div class="card-container">
+      <div class="card">
+        <img src="https://source.unsplash.com/400x300/?burger" alt="" />
+        <h4>KFC</h4>
+        <p>⭐ 4.0 • 30–40 mins</p>
+        <p class="price">Items at ₹75</p>
+      </div>
+      <div class="card">
+        <img src="https://source.unsplash.com/400x300/?biryani" alt="" />
+        <h4>Bilal Biryani</h4>
+        <p>⭐ 4.3 • 25–30 mins</p>
+        <p class="price">Items at ₹149</p>
+      </div>
+      <div class="card">
+        <img src="https://source.unsplash.com/400x300/?south-indian-food" alt="" />
+        <h4>Aryabhavan Foods</h4>
+        <p>⭐ 4.3 • 25–30 mins</p>
+        <p class="offer">10% OFF above ₹599</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Categories -->
+  <section class="categories">
+    <h3>What's on your mind?</h3>
+    <div class="cat-container">
+      <div class="cat">🍔 Burgers</div>
+      <div class="cat">🍕 Pizza</div>
+      <div class="cat">🥗 Paratha</div>
+      <div class="cat">🥟 Momos</div>
+      <div class="cat">🍛 Biryani</div>
+    </div>
+  </section>
+
+  <!-- Offer -->
+  <section class="promo">
+    <img src="https://source.unsplash.com/400x300/?thali,indian-food" alt="" />
+    <div class="promo-text">
+      <h4>R.K Foods</h4>
+      <p>Get items at ₹99*</p>
+      <button>ORDER NOW</button>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Fast Food Zone </p>
+  </footer>
+  
+</body>
+</html>
